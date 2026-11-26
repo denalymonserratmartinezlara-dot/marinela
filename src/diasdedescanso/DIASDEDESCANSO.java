@@ -15,6 +15,10 @@ public class DIASDEDESCANSO {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+   
+          pantallaInicial v = new pantallaInicial();
+        v.setSize(400, 300);
+        v.setVisible(true);
     }
     
 }
